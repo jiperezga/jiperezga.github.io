@@ -1,0 +1,186 @@
+---
+layout: post
+title: "Parcial IV"
+main-class: 'presentaciones'
+permalink: /EstadisticaII/EstII:title.html
+tags:
+
+introduction: Parcial IV
+
+header-includes:
+   - \usepackage{amsmath,amssymb,amsthm,amsfonts}
+   - \usepackage[sectionbib]{natbib}
+   - \usepackage[hidelinks]{hyperref}
+output:
+  md_document:
+    variant: markdown_strict+backtick_code_blocks+autolink_bare_uris+ascii_identifiers+tex_math_single_backslash
+    preserve_yaml: TRUE
+always_allow_html: yes   
+knit: (function(inputFile, encoding) {
+  rmarkdown::render(inputFile, encoding = encoding,
+  output_dir = "../../EstadisticaII/_posts/", output_format = "all"  ) })
+bibliography: "../../referencias.bib"
+csl: "../../apa.csl"
+---
+
+```{r knitr_init, echo=FALSE, cache=FALSE}
+library(knitr)
+## Global options
+opts_chunk$set(echo=TRUE,
+               cache=TRUE,
+               prompt=FALSE,
+               tidy=TRUE,
+               comment=NA,
+               message=FALSE,
+               warning=FALSE,
+               fig.path = paste0("../../EstadisticaII/images/", "ParcialIV"),
+               cache.path = "../../EstadisticaII/cache/",
+               cache = FALSE)
+```
+
+# Parcial IV
+La solución, paso a paso e interpretaciones deben realizarse en word u otro editor de texto, y enviar el parcial al correo \texttt{jivan.perez@udea.edu.co} a más tardar el día **domingo 13 de Diciembre a las 11:59 PM**.
+
+Quedo atento a cualquier duda o inquietud que les surja durante el Parcial. No duden en preguntar, pero no pretendan que les haga el punto o les diga "así está bien" >:|
+
+# Nota
+**Lea atentamente el parcial**. Recuerden interpretar todos los resultados en el contexto del enunciado!!!, **no hacerlo les va hacer perder punto!!!!** >:c
+
+# Bases y enunciados
+## Aisales Gonzalez Jonh Wimer Alexis
+* [Enunciado](https://jiperezga.github.io/Dataset/Parcial/P1036253973.pdf)
+* [Base de Datos](https://jiperezga.github.io/Dataset/Parcial/B1036253973.csv)
+
+## Bedoya Ramirez Kevin Mateo
+* [Enunciado](https://jiperezga.github.io/Dataset/Parcial/P1038868438.pdf)
+* [Base de Datos](https://jiperezga.github.io/Dataset/Parcial/B1038868438.csv)
+
+## Caicedo Puenguenan Yuliana Katerine
+* [Enunciado](https://jiperezga.github.io/Dataset/Parcial/P1088589967.pdf)
+* [Base de Datos](https://jiperezga.github.io/Dataset/Parcial/B1088589967.csv)
+
+## Canchila Sanchez Jhan Carlos
+* [Enunciado](https://jiperezga.github.io/Dataset/Parcial/P1017264364.pdf)
+* [Base de Datos](https://jiperezga.github.io/Dataset/Parcial/B1017264364.csv)
+
+## Cano Lopez Santiago
+* [Enunciado](https://jiperezga.github.io/Dataset/Parcial/P1033178806.pdf)
+* [Base de Datos](https://jiperezga.github.io/Dataset/Parcial/B1033178806.csv)
+
+## Castano Patino Jose Daniel
+* [Enunciado](https://jiperezga.github.io/Dataset/Parcial/P1015069933.pdf)
+* [Base de Datos](https://jiperezga.github.io/Dataset/Parcial/B1015069933.csv)
+
+## Dagua Taquinas Harold Matias
+* [Enunciado](https://jiperezga.github.io/Dataset/Parcial/P1061498700.pdf)
+* [Base de Datos](https://jiperezga.github.io/Dataset/Parcial/B1061498700.csv)
+
+## Gomez Agudelo Valeria
+* [Enunciado](https://jiperezga.github.io/Dataset/Parcial/P1001456933.pdf)
+* [Base de Datos](https://jiperezga.github.io/Dataset/Parcial/B1001456933.csv)
+
+## Gonzalez Lopez Sebastian
+* [Enunciado](https://jiperezga.github.io/Dataset/Parcial/P1023630911.pdf)
+* [Base de Datos](https://jiperezga.github.io/Dataset/Parcial/B1023630911.csv)
+
+## Grajales Lezcano Jeferson
+* [Enunciado](https://jiperezga.github.io/Dataset/Parcial/P1001144033.pdf)
+* [Base de Datos](https://jiperezga.github.io/Dataset/Parcial/B1001144033.csv)
+
+## Guerra Espana Maria Catalina
+* [Enunciado](https://jiperezga.github.io/Dataset/Parcial/P1067590241.pdf)
+* [Base de Datos](https://jiperezga.github.io/Dataset/Parcial/B1067590241.csv)
+
+## Hincapie Mira Ana Maria
+* [Enunciado](https://jiperezga.github.io/Dataset/Parcial/P1000193802.pdf)
+* [Base de Datos](https://jiperezga.github.io/Dataset/Parcial/B1000193802.csv)
+
+## Lopez Madrid Jacobo
+* [Enunciado](https://jiperezga.github.io/Dataset/Parcial/P1020112258.pdf)
+* [Base de Datos](https://jiperezga.github.io/Dataset/Parcial/B1020112258.csv)
+
+## Martinez Cuadrado Leonardo Enrique
+* [Enunciado](https://jiperezga.github.io/Dataset/Parcial/P1066270379.pdf)
+* [Base de Datos](https://jiperezga.github.io/Dataset/Parcial/B1066270379.csv)
+
+## Martinez Moreno Jaseily
+* [Enunciado](https://jiperezga.github.io/Dataset/Parcial/P1034918778.pdf)
+* [Base de Datos](https://jiperezga.github.io/Dataset/Parcial/B1034918778.csv)
+
+## Medina Perdomo Juan Diego
+* [Enunciado](https://jiperezga.github.io/Dataset/Parcial/P1077723069.pdf)
+* [Base de Datos](https://jiperezga.github.io/Dataset/Parcial/B1077723069.csv)
+
+## Morales Rendon Juan Camilo
+* [Enunciado](https://jiperezga.github.io/Dataset/Parcial/P1040571717.pdf)
+* [Base de Datos](https://jiperezga.github.io/Dataset/Parcial/B1040571717.csv)
+
+## Navarro Rincon Juan Diego
+* [Enunciado](https://jiperezga.github.io/Dataset/Parcial/P1091654386.pdf)
+* [Base de Datos](https://jiperezga.github.io/Dataset/Parcial/B1091654386.csv)
+
+## Pineda Torres Dairo Jose
+* [Enunciado](https://jiperezga.github.io/Dataset/Parcial/P1067597132.pdf)
+* [Base de Datos](https://jiperezga.github.io/Dataset/Parcial/B1067597132.csv)
+
+## Pulgarin Gonzalez Mateo
+* [Enunciado](https://jiperezga.github.io/Dataset/Parcial/P1036448181.pdf)
+* [Base de Datos](https://jiperezga.github.io/Dataset/Parcial/B1036448181.csv)
+
+## Rendon Jimenez Estefania
+* [Enunciado](https://jiperezga.github.io/Dataset/Parcial/P1000637650.pdf)
+* [Base de Datos](https://jiperezga.github.io/Dataset/Parcial/B1000637650.csv)
+
+## Rodriguez Morales Thomas
+* [Enunciado](https://jiperezga.github.io/Dataset/Parcial/P1025640384.pdf)
+* [Base de Datos](https://jiperezga.github.io/Dataset/Parcial/B1025640384.csv)
+
+## Salas Córdoba Laura Valentina
+* [Enunciado](https://jiperezga.github.io/Dataset/Parcial/P1034778734.pdf)
+* [Base de Datos](https://jiperezga.github.io/Dataset/Parcial/B1034778734.csv)
+
+## Salazar Tabera Isabella Andrea
+* [Enunciado](https://jiperezga.github.io/Dataset/Parcial/P1013339996.pdf)
+* [Base de Datos](https://jiperezga.github.io/Dataset/Parcial/B1013339996.csv)
+
+## Sierra Orrego Ana Maria
+* [Enunciado](https://jiperezga.github.io/Dataset/Parcial/P1020111092.pdf)
+* [Base de Datos](https://jiperezga.github.io/Dataset/Parcial/B1020111092.csv)
+
+## Torres Villegas Hugo Alejandro
+* [Enunciado](https://jiperezga.github.io/Dataset/Parcial/P1018233449.pdf)
+* [Base de Datos](https://jiperezga.github.io/Dataset/Parcial/B1018233449.csv)
+
+## Tous Assia Alejandro
+* [Enunciado](https://jiperezga.github.io/Dataset/Parcial/P1103861150.pdf)
+* [Base de Datos](https://jiperezga.github.io/Dataset/Parcial/B1103861150.csv)
+
+## Triana Ramos Nikolas Mauricio
+* [Enunciado](https://jiperezga.github.io/Dataset/Parcial/P1091971683.pdf)
+* [Base de Datos](https://jiperezga.github.io/Dataset/Parcial/B1091971683.csv)
+
+## Urshela Palacios Justin Javier
+* [Enunciado](https://jiperezga.github.io/Dataset/Parcial/P1077710125.pdf)
+* [Base de Datos](https://jiperezga.github.io/Dataset/Parcial/B1077710125.csv)
+
+## Vargas Acevedo Maria Leonor
+* [Enunciado](https://jiperezga.github.io/Dataset/Parcial/P1007142409.pdf)
+* [Base de Datos](https://jiperezga.github.io/Dataset/Parcial/B1007142409.csv)
+
+## Velasquez Madrid Sofia
+* [Enunciado](https://jiperezga.github.io/Dataset/Parcial/P1020223499.pdf)
+* [Base de Datos](https://jiperezga.github.io/Dataset/Parcial/B1020223499.csv)
+
+## Velez Grajales Valentina
+* [Enunciado](https://jiperezga.github.io/Dataset/Parcial/P1041351115.pdf)
+* [Base de Datos](https://jiperezga.github.io/Dataset/Parcial/B1041351115.csv)
+
+## Zapata Arias Santiago
+* [Enunciado](https://jiperezga.github.io/Dataset/Parcial/P1091884394.pdf)
+* [Base de Datos](https://jiperezga.github.io/Dataset/Parcial/B1091884394.csv)
+
+## Zapata Perez Manuela
+* [Enunciado](https://jiperezga.github.io/Dataset/Parcial/P1034918715.pdf)
+* [Base de Datos](https://jiperezga.github.io/Dataset/Parcial/B1034918715.csv)
+
+<h1> Mucha Suerte! </h1>
